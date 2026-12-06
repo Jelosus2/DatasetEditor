@@ -440,7 +440,7 @@ function toggleGroupTagSelection(tag: string) {
                     </div>
                     <div class="flex h-[50%] flex-col border-t-2 border-gray-400 pt-1 dark:border-base-content/10">
                         <div
-                            class="mb-2 flex h-fit flex-wrap gap-2 overflow-auto scroll-smooth"
+                            class="mb-2 flex h-fit flex-wrap gap-2 overflow-auto scroll-smooth editable-tag-list"
                             data-role="group-tag-list"
                             @dragover.prevent="onGroupTagListDragOver"
                             @drop.prevent="onGroupTagDrop"

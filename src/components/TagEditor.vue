@@ -664,7 +664,7 @@ function toggleReorderTagSelection(tag: string) {
                         </label>
                     </div>
                     <div
-                        class="mb-2 flex min-h-0 flex-1 flex-wrap content-start gap-2 overflow-auto scroll-smooth pt-1"
+                        class="mb-2 flex min-h-0 flex-1 flex-wrap content-start gap-2 overflow-auto scroll-smooth pt-1 editable-tag-list"
                         data-role="tag-list"
                         @dragover.prevent="onTagListDragOver($event)"
                         @drop.prevent="onTagListDrop"
@@ -799,7 +799,7 @@ function toggleReorderTagSelection(tag: string) {
                             <button class="btn btn-outline btn-error" @click="tagPosition = -1">Reset</button>
                         </div>
                     </div>
-                    <div class="mb-2 flex min-h-0 flex-1 flex-wrap content-start gap-2 overflow-auto scroll-smooth pt-1">
+                    <div class="mb-2 flex min-h-0 flex-1 flex-wrap content-start gap-2 overflow-auto scroll-smooth pt-1 editable-tag-list">
                         <EditableTagChip
                             v-for="tag in displayedGlobalTagsList"
                             :key="tag"
