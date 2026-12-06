@@ -86,3 +86,14 @@
 *::-webkit-scrollbar-thumb:hover {
     background: var(--scrollbar-thumb-hover);
 }
+
+/* A wrapping list of EditableTagChip. Reserves an empty strip on the right, as wide as a
+   chip grows when hovered, so the last chip of a row has room to expand into. The
+   timeline names let chips find the hovered or edited chip (see EditableTagChip.vue). */
+.editable-tag-list {
+    padding-right: calc(var(--spacing) * 4.5);
+    timeline-scope: --tag-chip-hover, --tag-chip-focus;
+    /* Hovering one chip while editing another in the same row needs two chips' worth of
+       room; clip the excess rather than flash a horizontal scrollbar. */
+    overflow-x: hidden;
+}
